@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop precision gaming peripherals - ARCHADIA">
+    <title>Shop — ARCHADIA</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/styles/navbar.css">
+    <link rel="stylesheet" href="/ProductPage/productpage.css">
+    <script type="module" src="/components/navbar.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <main class="shop-container">
+        <div class="shop-header">
+            <h1>Our Products</h1>
+            <p>Tournament-grade gaming peripherals for every player</p>
+        </div>
+
+        <div class="shop-content">
+            <aside class="filters-sidebar" aria-label="Product filters">
+                <div class="filter-group">
+                    <h3>Category</h3>
+                    <div class="category-options">
+                        <label>
+                            <input type="radio" name="category" value="" checked>
+                            <span>All Products</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="category" value="Mouse">
+                            <span>Mice</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="category" value="Keyboard">
+                            <span>Keyboards</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="category" value="Headset">
+                            <span>Headsets</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Sort By</h3>
+                    <select id="sort-select" aria-label="Sort products">
+                        <option value="">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </aside>
+
+            <div class="products-section">
+                <div class="products-toolbar">
+                    <span id="results-count" class="results-count">Loading catalog...</span>
+                </div>
+                <div class="products-grid" id="products-grid">
+                    <div class="loading">
+                        <i class="fa-solid fa-spinner fa-spin"></i> Loading products...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Product Quick View Modal -->
+    <div class="product-modal-backdrop" id="product-modal" hidden>
+        <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close" aria-label="Close product details">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="socials">
+            <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="contact-us">
+            <a href="/Support/support.html">Contact Us</a>
+        </div>
+        <div class="copy">&copy; 2025 ARCHADIA. All rights reserved.</div>
+    </footer>
+
+    <script src="/ProductPage/productpage.js"></script>
+</body>
+
+</html>

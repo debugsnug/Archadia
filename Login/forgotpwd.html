@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password — ARCHADIA</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/Login/login.css">
+</head>
+
+<body>
+    <main class="auth-page">
+        <a href="/Login/login.html" class="return-home">
+            <i class="fa-solid fa-arrow-left"></i> Back to Sign In
+        </a>
+
+        <div class="auth-card">
+            <div class="auth-brand">
+                <img src="/assets/archadia-logo.svg" alt="ARCHADIA">
+            </div>
+
+            <h1 style="font-family: var(--font-tech); font-size: 1.3rem; text-align: center; margin: 0 0 8px;">Reset Password</h1>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem; text-align: center; margin: 0 0 24px;">
+                Enter the email address associated with your account.
+            </p>
+
+            <div id="reset-message" class="auth-message" hidden></div>
+
+            <form id="reset-form" novalidate>
+                <div class="input-group">
+                    <label for="reset-email">Email Address</label>
+                    <input type="email" id="reset-email" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <button type="submit" class="submit-btn">Send Reset Link</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="/Login/forgotpwd.js"></script>
+</body>
+
+</html>

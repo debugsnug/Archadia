@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ARCHADIA Customer Support, Warranty & FAQ">
+    <title>Support — ARCHADIA</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/styles/navbar.css">
+    <link rel="stylesheet" href="/Support/support.css">
+    <script type="module" src="/components/navbar.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <main class="support-container">
+        <header class="support-hero">
+            <h1>Talk to <span>Us</span></h1>
+            <p>Have a question about your order, warranty, or gear setup? We're here to help.</p>
+        </header>
+
+        <section class="support-grid">
+            <div class="support-card">
+                <h2><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="accordion" aria-expanded="false">
+                            <span>What warranty is included with ARCHADIA peripherals?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="panel">
+                            <p>All ARCHADIA mice, keyboards, and headsets include a 2-year limited hardware warranty covering manufacturing defects and switch failures.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="accordion" aria-expanded="false">
+                            <span>How long does shipping take?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="panel">
+                            <p>Standard shipping across India takes 3–5 business days. Express dispatch is available for metro cities within 24–48 hours.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="accordion" aria-expanded="false">
+                            <span>What is your return and replacement policy?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="panel">
+                            <p>We offer a 14-day hassle-free return or replacement window for unused items in original packaging, or immediate replacement for DOA units.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="accordion" aria-expanded="false">
+                            <span>Are ARCHADIA wireless peripherals compatible with macOS and Linux?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="panel">
+                            <p>Yes. All USB-C, 2.4GHz dongle, and Bluetooth peripherals work plug-and-play across Windows, macOS, and Linux systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="support-card">
+                <h2><i class="fa-solid fa-headset"></i> Send Us a Message</h2>
+                <div id="support-feedback" class="support-feedback" hidden></div>
+
+                <form id="support-form" class="support-form" novalidate>
+                    <div class="form-group">
+                        <label for="support-name">Your Name</label>
+                        <input type="text" id="support-name" placeholder="Alex Mercer" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="support-email">Email Address</label>
+                        <input type="email" id="support-email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="support-topic">Topic</label>
+                        <select id="support-topic">
+                            <option value="order">Order &amp; Shipping</option>
+                            <option value="warranty">Warranty &amp; Repairs</option>
+                            <option value="product">Product Question</option>
+                            <option value="feedback">General Feedback</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="support-message">Message</label>
+                        <textarea id="support-message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="socials">
+            <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="contact-us">
+            <a href="/Support/support.html">Contact Us</a>
+        </div>
+        <div class="copy">&copy; 2025 ARCHADIA. All rights reserved.</div>
+    </footer>
+
+    <script src="/Support/support.js"></script>
+</body>
+
+</html>

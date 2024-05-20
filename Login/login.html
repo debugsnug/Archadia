@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in or create an ARCHADIA account">
+    <title>Sign In — ARCHADIA</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/Login/login.css">
+</head>
+
+<body>
+    <main class="auth-page">
+        <a href="/index.html" class="return-home">
+            <i class="fa-solid fa-arrow-left"></i> Back to Store
+        </a>
+
+        <div class="auth-card">
+            <div class="auth-brand">
+                <img src="/assets/archadia-logo.svg" alt="ARCHADIA">
+            </div>
+
+            <div class="auth-tabs" role="tablist">
+                <button type="button" class="tab-btn active" id="tab-login" role="tab" aria-selected="true">Login</button>
+                <button type="button" class="tab-btn" id="tab-signup" role="tab" aria-selected="false">Sign Up</button>
+            </div>
+
+            <div id="auth-message" class="auth-message" hidden></div>
+
+            <form id="login-form" class="auth-form" novalidate>
+                <div class="input-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <div class="input-group">
+                    <label for="login-password">Password</label>
+                    <div class="password-field">
+                        <input type="password" id="login-password" placeholder="Enter your password" required autocomplete="current-password">
+                        <button type="button" class="toggle-password" data-target="login-password" aria-label="Toggle password visibility">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-meta">
+                    <a href="/Login/forgotpwd.html" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="submit-btn" id="login-submit">Sign In</button>
+
+                <p class="switch-hint">
+                    New to ARCHADIA? <button type="button" class="link-btn" id="go-signup">Create an account</button>
+                </p>
+            </form>
+
+            <form id="signup-form" class="auth-form" hidden novalidate>
+                <div class="input-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <div class="input-group">
+                    <label for="signup-password">Password</label>
+                    <div class="password-field">
+                        <input type="password" id="signup-password" placeholder="Minimum 6 characters" required autocomplete="new-password">
+                        <button type="button" class="toggle-password" data-target="signup-password" aria-label="Toggle password visibility">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="signup-confirm">Confirm Password</label>
+                    <div class="password-field">
+                        <input type="password" id="signup-confirm" placeholder="Re-enter your password" required autocomplete="new-password">
+                        <button type="button" class="toggle-password" data-target="signup-confirm" aria-label="Toggle password visibility">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn" id="signup-submit">Create Account</button>
+
+                <p class="switch-hint">
+                    Already have an account? <button type="button" class="link-btn" id="go-login">Sign in</button>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <script src="/Login/login.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "p1",
+    "name": "Pro Mouse X1",
+    "category": "Mouse",
+    "price": 1999,
+    "originalPrice": 2499,
+    "image": "/assets/products/mous1.webp",
+    "rating": 4.8,
+    "reviews": 124,
+    "description": "High-precision gaming mouse with 16,000 DPI sensor",
+    "specs": [
+      "16,000 DPI optical sensor",
+      "8 programmable buttons",
+      "RGB lighting",
+      "Wired USB connection",
+      "50M click lifespan"
+    ],
+    "stock": 45
+  },
+  {
+    "id": "p2",
+    "name": "Elite Mouse Pro",
+    "category": "Mouse",
+    "price": 2799,
+    "originalPrice": 3299,
+    "image": "/assets/products/mous2.webp",
+    "rating": 4.9,
+    "reviews": 89,
+    "description": "Professional-grade wireless gaming mouse with low-latency connection",
+    "specs": [
+      "20,000 DPI sensor",
+      "Dual-mode wireless",
+      "12-hour battery",
+      "7 programmable buttons",
+      "Premium grip coating"
+    ],
+    "stock": 32
+  },
+  {
+    "id": "p3",
+    "name": "Precision Keyboard RGB",
+    "category": "Keyboard",
+    "price": 4999,
+    "originalPrice": 5999,
+    "image": "/assets/products/keyb1.webp",
+    "rating": 4.7,
+    "reviews": 156,
+    "description": "Mechanical gaming keyboard with customizable RGB lighting",
+    "specs": [
+      "Mechanical red switches",
+      "Per-key RGB lighting",
+      "Aluminum frame",
+      "USB-C connection",
+      "Programmable keys"
+    ],
+    "stock": 28
+  },
+  {
+    "id": "p4",
+    "name": "Ultimate Gaming Keyboard",
+    "category": "Keyboard",
+    "price": 6999,
+    "originalPrice": 7999,
+    "image": "/assets/products/keyb2.webp",
+    "rating": 4.9,
+    "reviews": 203,
+    "description": "Premium wireless mechanical keyboard with advanced features",
+    "specs": [
+      "Mechanical blue switches",
+      "Wireless 2.4GHz + Bluetooth",
+      "60-hour battery",
+      "Aluminum chassis",
+      "Hot-swap switches"
+    ],
+    "stock": 18
+  },
+  {
+    "id": "p5",
+    "name": "Surround Sound Headset",
+    "category": "Headset",
+    "price": 2499,
+    "originalPrice": 3299,
+    "image": "/assets/products/headset1.webp",
+    "rating": 4.6,
+    "reviews": 98,
+    "description": "Professional gaming headset with 7.1 surround sound",
+    "specs": [
+      "7.1 surround sound",
+      "40mm drivers",
+      "Noise-cancelling mic",
+      "Padded ear cups",
+      "Wired USB connection"
+    ],
+    "stock": 41
+  },
+  {
+    "id": "p6",
+    "name": "Wireless Elite Headset",
+    "category": "Headset",
+    "price": 4299,
+    "originalPrice": 5299,
+    "image": "/assets/products/headset2.webp",
+    "rating": 4.8,
+    "reviews": 167,
+    "description": "Wireless gaming headset with crystal-clear audio and extended battery",
+    "specs": [
+      "50mm drivers",
+      "Wireless 2.4GHz connection",
+      "30-hour battery",
+      "Active noise cancellation",
+      "Boom microphone"
+    ],
+    "stock": 35
+  }
+]

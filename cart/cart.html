@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopping Cart - ARCHADIA">
+    <title>Shopping Cart — ARCHADIA</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/styles/navbar.css">
+    <link rel="stylesheet" href="cart.css">
+    <script type="module" src="/components/navbar.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <main class="cart-container">
+        <div class="cart-content">
+            <h1>Shopping Cart</h1>
+
+            <div class="cart-layout">
+                <div class="cart-items-section">
+                    <div id="cart-items"></div>
+                    <div id="empty-message" class="empty-message">
+                        <i class="fa-solid fa-shopping-cart"></i>
+                        <p>Your cart is empty</p>
+                        <a href="/ProductPage/productpage.html" class="continue-shopping">Continue Shopping</a>
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-card">
+                        <h2>Order Summary</h2>
+
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">₹0</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="shipping">₹0</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Tax (18%):</span>
+                            <span id="tax">₹0</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row total">
+                            <span>Total:</span>
+                            <span id="total">₹0</span>
+                        </div>
+
+                        <button id="checkout-btn" class="checkout-btn" disabled>
+                            Proceed to Checkout
+                        </button>
+
+                        <a href="/ProductPage/productpage.html" class="continue-shopping-btn">
+                            Continue Shopping
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="socials">
+            <a href="https://www.github.com" class="fa fa-github" target="_blank" aria-label="GitHub"></a>
+            <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank" aria-label="LinkedIn"></a>
+            <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank" aria-label="Instagram"></a>
+        </div>
+        <div class="contact-us">
+            <a href="/Support/support.html">Contact Us</a>
+        </div>
+        <div class="copy">© 2025, ARCHADIA. All rights reserved.</div>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+
+</html>

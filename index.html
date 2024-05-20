@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ARCHADIA - Precision gaming peripherals including mechanical keyboards, ultralight mice, and surround headsets">
+    <title>ARCHADIA — Precision Gaming Peripherals</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Noto+Sans:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/styles/navbar.css">
+    <link rel="stylesheet" href="/index.css">
+    <script type="module" src="/components/navbar.js"></script>
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+    <main>
+        <section class="hero-section">
+            <div class="slider" aria-label="Featured gaming gear">
+                <div class="slides" id="hero-slides">
+                    <div class="slide">
+                        <img src="/assets/slide-keyboard.webp" alt="Mechanical Gaming Keyboards">
+                    </div>
+                    <div class="slide">
+                        <img src="/assets/slide-mouse.jpg" alt="Precision Gaming Mice">
+                    </div>
+                    <div class="slide">
+                        <img src="/assets/slide-headset.webp" alt="Surround Gaming Headsets">
+                    </div>
+                </div>
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">NEXT-GEN ESPORTS HARDWARE</span>
+                        <h1>ENGINEERED FOR PRECISION</h1>
+                        <p>Tournament-grade mechanical keyboards, 20K DPI wireless mice, and studio-tuned 7.1 headsets built for zero-compromise performance.</p>
+                        <div class="hero-actions">
+                            <a href="/ProductPage/productpage.html" class="btn-primary">Shop All Gear</a>
+                            <a href="/AboutUs/aboutus.html" class="btn-secondary">Our Story</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots" id="slider-dots" aria-label="Slide controls">
+                    <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                    <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <div class="section-header">
+                <h2>Explore by Category</h2>
+                <p>Select your weapon of choice</p>
+            </div>
+            <div class="product-container">
+                <a href="/ProductPage/productpage.html?category=Mouse" class="product">
+                    <div class="category-badge">01</div>
+                    <img src="/assets/m808_mouse_320x.png" alt="Gaming Mice" class="inner-image">
+                    <div class="category-meta">
+                        <div class="title">Mice</div>
+                        <span class="category-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="/ProductPage/productpage.html?category=Keyboard" class="product">
+                    <div class="category-badge">02</div>
+                    <img src="/assets/keyboard.png" alt="Gaming Keyboards" class="inner-image">
+                    <div class="category-meta">
+                        <div class="title">Keyboards</div>
+                        <span class="category-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="/ProductPage/productpage.html?category=Headset" class="product">
+                    <div class="category-badge">03</div>
+                    <img src="/assets/headset.png" alt="Gaming Headsets" class="inner-image">
+                    <div class="category-meta">
+                        <div class="title">Headsets</div>
+                        <span class="category-cta">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="main-message-container">
+            <div class="message-container">
+                <div class="image-1" role="img" aria-label="Precision gaming setup"></div>
+                <div class="text">
+                    <span class="text-tag">PERFORMANCE</span>
+                    <h2>Precision Engineered for Victory</h2>
+                    <p>Experience competitive gaming at its finest with ARCHADIA's cutting-edge peripherals. Our keyboards deliver ultra-responsive mechanical switches for split-second advantage, while our precision-engineered mice provide pixel-perfect accuracy. Whether you're an esports professional or dedicated player, ARCHADIA has the tools to elevate your gameplay.</p>
+                </div>
+                <div class="text">
+                    <span class="text-tag">AUDIO</span>
+                    <h2>Crystal Clear Communication</h2>
+                    <p>Dominate the competition with our premium gaming headsets featuring advanced noise-cancellation and 7.1 surround sound. Hear every footstep, every reload, and every crucial in-game audio cue with studio-quality clarity. Comfort-engineered ear cups keep you locked in through marathon sessions.</p>
+                </div>
+                <div class="image-2" role="img" aria-label="Gaming headset and audio gear"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="socials">
+            <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="contact-us">
+            <a href="/Support/support.html">Contact Us</a>
+        </div>
+        <div class="copy">&copy; 2025 ARCHADIA. All rights reserved.</div>
+    </footer>
+
+    <script>
+        (function () {
+            const slides = document.getElementById('hero-slides');
+            const dots = document.querySelectorAll('#slider-dots .dot');
+            let current = 0;
+            const total = dots.length;
+
+            function goToSlide(index) {
+                current = (index + total) % total;
+                slides.style.transform = `translateX(-${current * 100}%)`;
+                dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+            }
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => goToSlide(Number(dot.dataset.slide)));
+            });
+
+            setInterval(() => goToSlide(current + 1), 5000);
+        })();
+    </script>
+</body>
+
+</html>
